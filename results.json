@@ -1196,11 +1196,6 @@
    "ios": "warning"
   },
   {
-   "name": "http-ece",
-   "android": "warning",
-   "ios": "warning"
-  },
-  {
    "name": "pyppmd",
    "android": "warning",
    "ios": "warning"
@@ -1799,7 +1794,12 @@
    "name": "llguidance",
    "android": "warning",
    "ios": "warning"
+  },
+  {
+   "name": "polyleven",
+   "android": "warning",
+   "ios": "warning"
   }
  ],
- "last_update": "Thursday, 10 December 2026, 00:43:11 UTC"
+ "last_update": "Friday, 11 December 2026, 03:10:43 UTC"
 }
