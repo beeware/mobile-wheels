@@ -1641,11 +1641,6 @@
    "ios": "warning"
   },
   {
-   "name": "aioquic",
-   "android": "warning",
-   "ios": "warning"
-  },
-  {
    "name": "pyhive",
    "android": "warning",
    "ios": "warning"
@@ -1799,7 +1794,12 @@
    "name": "polyleven",
    "android": "warning",
    "ios": "warning"
+  },
+  {
+   "name": "clang-format",
+   "android": "warning",
+   "ios": "warning"
   }
  ],
- "last_update": "Friday, 18 December 2026, 16:08:50 UTC"
+ "last_update": "Saturday, 19 December 2026, 15:26:01 UTC"
 }
