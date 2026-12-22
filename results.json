@@ -1621,6 +1621,11 @@
    "ios": "warning"
   },
   {
+   "name": "harfile",
+   "android": "warning",
+   "ios": "warning"
+  },
+  {
    "name": "shellcheck-py",
    "android": "warning",
    "ios": "warning"
@@ -1794,12 +1799,7 @@
    "name": "polyleven",
    "android": "warning",
    "ios": "warning"
-  },
-  {
-   "name": "clang-format",
-   "android": "warning",
-   "ios": "warning"
   }
  ],
- "last_update": "Monday, 21 December 2026, 19:44:42 UTC"
+ "last_update": "Tuesday, 22 December 2026, 17:28:13 UTC"
 }
