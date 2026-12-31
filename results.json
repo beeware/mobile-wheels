@@ -1777,8 +1777,8 @@
   },
   {
    "name": "djlint",
-   "android": "pure-py",
-   "ios": "pure-py"
+   "android": "warning",
+   "ios": "warning"
   },
   {
    "name": "sgmllib3k",
@@ -1801,5 +1801,5 @@
    "ios": "warning"
   }
  ],
- "last_update": "Wednesday, 30 December 2026, 17:32:36 UTC"
+ "last_update": "Thursday, 31 December 2026, 17:46:40 UTC"
 }
